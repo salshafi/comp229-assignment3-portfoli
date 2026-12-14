@@ -26,7 +26,7 @@ export default function Project() {
           restructuring the page */}
 
       <div>
-        <img src="/project-gradetracker.png" alt="GradeTrackerApi" width="300" />
+        <img loading="lazy" decoding="async" src="/project-gradetracker.png" alt="GradeTrackerApi" width="300" />
         <h3>GradeTrackerApi</h3>
         <p>
           A full-stack academic tracking system built with ASP.NET Core
@@ -40,7 +40,7 @@ export default function Project() {
       </div>
 
       <div>
-        <img src="/project-jobtracker.png" alt="job-tracker-api" width="300" />
+        <img loading="lazy" decoding="async" src="/project-jobtracker.png" alt="job-tracker-api" width="300" />
         <h3>job-tracker-api</h3>
         <p>
           A FastAPI backend that tracks job applications through a
@@ -54,7 +54,7 @@ export default function Project() {
       </div>
 
       <div>
-        <img src="/project-portfolio.png" alt="This Portfolio Site" width="300" />
+        <img loading="lazy" decoding="async" src="/project-portfolio.png" alt="This Portfolio Site" width="300" />
         <h3>This Portfolio Site</h3>
         <p>
           The site you're viewing right now — built with React and
