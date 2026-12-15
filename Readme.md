@@ -1,4 +1,4 @@
-# COMP229 Assignment 3: MERN Portfolio
+# COMP229 MERN Portfolio (Assignment 3 app, Assignment 4: testing, deployment and CI/CD)
 
 Full-stack portfolio app (MongoDB, Express, React, Node) with JWT authentication and role-based CRUD.
 
